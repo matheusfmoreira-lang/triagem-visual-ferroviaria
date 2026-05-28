@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+resultados/
+resultados_separados/
+imagens/
+amostra_resultados_apresentacao/
+
+*.zip
+.env
+.DS_Store

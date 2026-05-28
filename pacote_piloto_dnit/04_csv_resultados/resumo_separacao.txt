@@ -1,0 +1,22 @@
+Resumo da separacao dos resultados
+======================================
+CSV lido: resultados\relatorio_processamento.csv
+Pasta de saida: resultados_separados
+Linhas processadas: 190
+Arquivos copiados: 760
+Arquivos ausentes ignorados: 0
+
+Por status e tipo:
+- BAIXO/tradicional: 64 imagem(ns)
+- BAIXO/drone: 92 imagem(ns)
+- MEDIO/tradicional: 16 imagem(ns)
+- MEDIO/drone: 10 imagem(ns)
+- ALTO/tradicional: 7 imagem(ns)
+- ALTO/drone: 1 imagem(ns)
+
+Melhores exemplos:
+- BAIXO: 5 exemplo(s)
+- MEDIO: 5 exemplo(s)
+- ALTO: 5 exemplo(s)
+Arquivos de melhores exemplos copiados: 60
+Arquivos de melhores exemplos ausentes ignorados: 0
